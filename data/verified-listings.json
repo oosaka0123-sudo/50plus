@@ -66,36 +66,6 @@
       "verified_at": "2026-09-04"
     },
     {
-      "id": "knit-cafe-87320",
-      "kind": "event",
-      "name": "ニットカフェ＠梅田",
-      "category": "手芸・ものづくり",
-      "topics": ["learning", "culture"],
-      "area": "大阪市北区・梅田",
-      "venue": "大阪市立総合生涯学習センター",
-      "address": "大阪市北区梅田1-2-2-500 大阪駅前第2ビル5階",
-      "schedule": "2026年10月17日・24日、11月7日・21日、12月5日 10:00〜12:00、全5回",
-      "start_date": "2026-10-17",
-      "end_date": "2026-12-05",
-      "occurrence_dates": [
-        "2026-10-17",
-        "2026-10-24",
-        "2026-11-07",
-        "2026-11-21",
-        "2026-12-05"
-      ],
-      "eligibility": "どなたでも",
-      "capacity": "15人・先着",
-      "fee": "受講料7,500円／5回（作品制作から参加は6,000円）、2,000円／1回。材料費2,950円。",
-      "summary": "初心者歓迎の編み物教室。初回は編み方練習、2回目から作品制作に取り組む案内になっている。",
-      "verification_note": "公式ページ間で申込期間の表記に差が見られるため、申込前に公式ページで最新情報を再確認してください。",
-      "source_urls": [
-        "https://www.manabi.city.osaka.lg.jp/yoyaku/KozaEventDetailInfo.html?jigyo_cd=87320",
-        "https://osakademanabu.com/umeda/"
-      ],
-      "verified_at": "2026-09-04"
-    },
-    {
       "id": "osaka-lifelong-learning",
       "kind": "resource",
       "name": "大阪市立生涯学習センター 講座・イベント",
