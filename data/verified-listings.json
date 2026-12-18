@@ -32,40 +32,6 @@
       "verified_at": "2026-09-04"
     },
     {
-      "id": "chinese-86992",
-      "kind": "event",
-      "name": "学んでみよう！中国語",
-      "category": "語学・学び",
-      "topics": ["learning"],
-      "area": "大阪市北区・梅田",
-      "venue": "大阪市立総合生涯学習センター",
-      "address": "大阪市北区梅田1-2-2-500 大阪駅前第2ビル5階",
-      "schedule": "2026年9月30日〜12月16日（10月14日・21日を除く毎週水曜日）19:00〜21:00、全10回",
-      "start_date": "2026-09-30",
-      "end_date": "2026-12-16",
-      "occurrence_dates": [
-        "2026-09-30",
-        "2026-10-07",
-        "2026-10-28",
-        "2026-11-04",
-        "2026-11-11",
-        "2026-11-18",
-        "2026-11-25",
-        "2026-12-02",
-        "2026-12-09",
-        "2026-12-16"
-      ],
-      "eligibility": "どなたでも",
-      "capacity": "24人・先着",
-      "registration_period": "2026年7月29日〜9月29日",
-      "fee": "受講料20,000円、テキスト代2,500円別途",
-      "summary": "初級者向けの中国語講座。文法や会話を中心に学び、最終回には総合練習・自由会話が予定されている。",
-      "source_urls": [
-        "https://www.manabi.city.osaka.lg.jp/yoyaku/KozaEventDetailInfo.html?janru=18&jigyo_cd=86992&searchmode=2"
-      ],
-      "verified_at": "2026-09-04"
-    },
-    {
       "id": "osaka-lifelong-learning",
       "kind": "resource",
       "name": "大阪市立生涯学習センター 講座・イベント",
